@@ -1,0 +1,13 @@
+Activity Diagram - Pasta
+
+Create an activity diagram modeling the steps a person follows when preparing a 
+quick pasta meal:
+
+A person starts by filling a pot with water and placing it on the stove to 
+boil. Once the water boils, they add the pasta and set a timer.
+
+While the pasta is cooking, the person prepares the sauce and grates some 
+cheese in parallel. Once both tasks are finished and the timer goes off, they 
+drain the pasta, mix it with the sauce, and serve it on a plate. Finally, if 
+they want cheese, they sprinkle the grated cheese on top; otherwise, they leave 
+it as is, and then eat the meal.
