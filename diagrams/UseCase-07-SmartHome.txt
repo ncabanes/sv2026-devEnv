@@ -1,0 +1,18 @@
+Use Case Diagram - Smart Home
+
+Create a use case diagram representing the actors, use cases, and relationships 
+involved in the following smart home and energy management platform:
+
+Homeowners can monitor real-time energy consumption across rooms and configure 
+automated routines (such as turning off lights or lowering blinds at a set 
+time). When a routine is triggered or a manual action is executed on a device, 
+the system must verify device connectivity before sending the command. If 
+energy consumption exceeds a user-defined threshold, the system sends a push 
+alert to the homeowner, who may optionally choose to activate "Eco Mode" to 
+temporarily reduce power draw on non-essential appliances.
+
+Energy technicians can inspect diagnostic logs and run remote calibration tests 
+on smart meters. Both homeowners and energy technicians must log in with their 
+credentials before using any system features, but we are not going to consider 
+it for the diagram. Also, account registration and password recovery are 
+outside the scope of this diagram.
